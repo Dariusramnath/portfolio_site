@@ -5,19 +5,20 @@ import { FiDownload } from "react-icons/fi";
 //components
 import Social from "@/components/Social";
 import Photo from "@/components/Photo";
+import Journey from "@/components/Journey";
 
 const Homepage = () => {
   return (
     <section className="h-full">
       <div className="container mx-auto h-full">
-        <div className="flex flex-col xl:flex-row items-center justify-between xl:pt-8 xl:pb-24">
+        <div className="flex flex-col xl:flex-row items-center justify-between xl:pt-8 xl:pb-10">
           <div className="text-center xl:text-left order-2 xl:order-none">
             <span className="text-xl">Software Developer</span>
             <h1>
               Hello I'm <br />{" "}
               <span className="text-accent">Christopher Ramnath</span>{" "}
             </h1>
-            <p className="max-w-[500px] mb-9 text-white/80">
+            <p className="max-w-[500px] mt-4 mb-9 text-white/80">
               I have 2 years of experience working in fullstack web development
               and I'm constantly looking for opportunities to learn and grow
             </p>
@@ -45,6 +46,7 @@ const Homepage = () => {
             <Photo />
           </div>
         </div>
+        <div><Journey /></div>
       </div>
     </section>
   );
