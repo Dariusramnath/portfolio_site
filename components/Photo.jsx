@@ -19,7 +19,7 @@ const Photo = () => {
             opacity: 1,
             transition: { delay: 2.4, duration: 0.4, ease: "easeInOut" },
           }}
-          className="w-[286px] h-[286px] xl:w-[498px] xl:h-[498px] mix-blend-lighten absolute"
+          className="w-[286px] h-[286px] xl:w-[498px] xl:h-[498px] mix-blend-difference absolute"
         >
           <Image
             src="/assets/dark_pro_pic.png"
